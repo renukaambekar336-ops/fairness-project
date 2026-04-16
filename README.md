@@ -13,9 +13,9 @@ pip install -r requirements.txt
 
 ##  Run
 
----bash
+```bash
 cd src
-python train_model.py
+python train_model.py```
 
 cd ../notebooks
 python fairness_analysis.py
@@ -48,10 +48,19 @@ After mitigation:
 
 ## Requirements
 
----bash
-pip install -r requirements.txt
+ ```bash
+pip install -r requirements.txt```
 
 ## Reproducibility
 
 * Python 3.12
 * Exact dependencies in 'requirements.txt'
+
+# Pretrained Model
+  The trained model (model.pkl) is hosted on Google Drive:
+  [Download model](https://drive.google.com/file/d/1np5oLuLsnE_Heev8yuu_laWNMQc77TCl/view?usp=drive_link)
+
+ How to use:
+ 1. Download the model
+ 2. Place it in the project folder
+ 3. Run th scripts
